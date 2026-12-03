@@ -8,5 +8,13 @@
   "default_port": 4173,
   "health_url": "http://127.0.0.1:4173/health.json",
   "framework": "vite-react",
-  "deployment": "vercel"
+  "deployment": {
+    "provider": "vercel",
+    "enabled": true
+  },
+  "schema_version": 1,
+  "runtime": {
+    "start_command": "Start RepCounter.bat",
+    "port": 4173
+  }
 }
